@@ -80,4 +80,4 @@ async def roastbattle(interaction: discord.Interaction, user1: discord.Member, u
     winner = random.choice([user1, user2])
     await interaction.response.send_message(f"🥊 ROAST BATTLE: {user1.mention} vs {user2.mention}\n\nWinner: {winner.mention} - {get_roast()}")
 
-bot.run(os.getenv("MTU3NzQwMTQxOTk5OTIxNTgwOA.G2DPaZ.-XnQuKjWHCMC9NshoEnw0V-4c4S0sKjZHOlYPQ"))
+bot.run(os.getenv("TOKEN"))
